@@ -1,11 +1,12 @@
 import ProfileImage from "../../public/images/header.jpeg";
 import Hero from "../component/Hero";
+import SkillPage from "../pages/SkillPage";
 
 const HomePage = () => {
   return (
     <div className="homepage pb-10">
       <div className="container mx-auto px-4">
-        <div className="hero flex items-center gap-20 pt-32">
+        <div className="hero flex items-center gap-20">
           <div className="box">
             <Hero />
             <h1 className="text-[32px]/tight font-medium mb-7 mt-7">
@@ -56,6 +57,9 @@ const HomePage = () => {
           </div>
         </div>
       </div>
+
+      {/* SKILL PAGE */}
+      <SkillPage />
     </div>
   );
 };

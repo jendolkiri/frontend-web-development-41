@@ -9,6 +9,8 @@ const Navbar = () => {
     setShow(!show);
   };
 
+  const nameWebsite = "Jendol Kiri";
+
   let menuActive = show ? "left-0" : "-left-full";
 
   useEffect(() => {
@@ -25,11 +27,13 @@ const Navbar = () => {
   let scrollActive = scroll ? "py-6 bg-white shadow" : "py-5";
 
   return (
-    <div className={`navbar fixed w-full transition-all ${scrollActive}`}>
+    <div
+      className={`sticky navbar top-0 z-50 w-full transition-all ${scrollActive}`}
+    >
       <div className="container mx-auto px-15">
         <div className="navbar-box flex items-center justify-between">
           <div className="logo">
-            <h1 className="text-4xl font-bold">Lonely</h1>
+            <h1 className="text-4xl font-bold">{nameWebsite}</h1>
           </div>
           <ul
             className={`flex lg:gap-12 md:static md:flex-row md:shadow-none md:bg-transparent md:w-auto md:h-full md:translate-y-0 gap-8 fixed ${menuActive} top-1/2 -translate-y-1/2 flex-col px-8 py-6 rounded shadow-lg shadow-slate-300`}
@@ -39,7 +43,7 @@ const Navbar = () => {
                 href="#"
                 className="font-medium opacity-60 text-whi hover:text-[#d43076]"
               >
-                Home a
+                Home
               </a>
             </li>
             <li>
