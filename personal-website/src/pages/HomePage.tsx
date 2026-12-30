@@ -1,66 +1,122 @@
+import { FaChevronRight } from "react-icons/fa";
 import ProfileImage from "../../public/images/header.jpeg";
 import Hero from "../component/Hero";
 import SkillPage from "../pages/SkillPage";
+FaChevronRight;
 
 const HomePage = () => {
   return (
-    <div className="homepage pb-10">
-      <div className="container mx-auto px-4">
-        <div className="hero flex items-center gap-20">
-          <div className="box">
-            <Hero />
-            <h1 className="text-[32px]/tight font-medium mb-7 mt-7">
-              About
-              <p className="text-base/8 mb-7">
+    <section id="about" className="bg-white pt-32 pb-16 lg:pb-20">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        {/* Section Tittle */}
+        <div className="mb-12">
+          <h1 className="text-3xl sm:text-4xl font-bold text-[#2c4964]">
+            About
+            <div className="mt-3 h-[3px] w-12 rounded-full bg-[#d43076]"></div>
+          </h1>
+              <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-[#5a656e]">
                 Building web products, exploring UI, and occasionally
-                documenting new technical things I have learned.
+                documenting new technical things I have learned
               </p>
-            </h1>
-            <div className="flex">
-              <div className="profile">
-                <img src={ProfileImage} alt="foto profile" />
+          
+
+          {/* Content Grid: Image (4 cols) + Biodata (8 cols) */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            {/* Profile Image */}
+            <div className="lg:col-span-4">
+              <img
+                src="/images/header.jpeg"
+                alt="foto profile"
+                className="aspect-[4/5] w-full object-cover"
+                style={{ objectPosition: "center 20%" }}
+              />
+            </div>
+
+            {/* Bio and Details */}
+            <div className="lg: col-span-8">
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#2c4964]">
+                Web Developer
+              </h2>
+              <p className="py-3 text-[15px] italic leading-relaxed text-[#5a656e]">
+                Frontend developer crafting fast, accesible web interface with
+                React and Typescript. I care about clean component architecture,
+                smooth micro-interactions, and turning ideas into reliable
+                products.
+              </p>
+
+              {/* Two-Column Details List */}
+              <div className="mt-2 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                <ul className="space-y-4">
+                  <li className="flex items-start gap-2 text-[15px] text-[#5a656e]">
+                    <FaChevronRight className="mt-1.5 h-3 w-3 shrink-0 text-[#d43076]" />
+                    <span>
+                      <strong className="mr-1 font-semibold text-[#2c4964]">
+                        Name:
+                      </strong>
+                      Muhamad Ridho
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2 text-[15px] text-[#5a656e]">
+                    <FaChevronRight className="mt-1.5 h-3 w-3 shrink-0 text-[#d43076]" />
+                    <span>
+                      <strong className="mr-1 font-semibold text-[#2c4964]">
+                        Birthday:
+                      </strong>
+                      29 Agustus 1993
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2 text-[15px] text-[#5a656e]">
+                    <FaChevronRight className="mt-1.5 h-3 w-3 shrink-0 text-[#d43076]" />
+                    <span className="min-w-0 break-words">
+                      <strong className="mr-1 font-semibold text-[#2c4964]">
+                        Website:
+                      </strong>
+                      www.example.com
+                    </span>
+                  </li>
+                </ul>
+                <ul className="space-y-4">
+                  <li className="flex items-start gap-2 text-[15px] text-[#5a656e]">
+                    <FaChevronRight className="mt-1.5 h-3 w-3 shrink-0 text-[#d43076]" />
+                    <span>
+                      <strong className="mr-1 font-semibold text-[#2c4964]">
+                        Phone:
+                      </strong>
+                      +62 821 2253 9599
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2 text-[15px] text-[#5a656e]">
+                    <FaChevronRight className="mt-1.5 h-3 w-3 shrink-0 text-[#d43076]" />
+                    <span>
+                      <strong className="mr-1 font-semibold text-[#2c4964]">
+                        City:
+                      </strong>
+                      Jakarta, Indonesia
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2 text-[15px] text-[#5a656e]">
+                    <FaChevronRight className="mt-1.5 h-3 w-3 shrink-0 text-[#d43076]" />
+                    <span>
+                      <strong className="mr-1 font-semibold text-[#2c4964]">
+                        Email:
+                      </strong>
+                      muhamad.ridho32@gmail.com
+                    </span>
+                  </li>
+                </ul>
               </div>
-              <div className="ml-8">
-                <h2 className="text-[32px]/tight">
-                  Web Developer
-                  <p className="text-base/8 mb-7">
-                    Frontend developer crafting fast, accessible web interfaces
-                    with React and TypeScript. I care about clean component
-                    architecture, smooth micro-interactions, and turning ideas
-                    into reliable products.
-                  </p>
-                </h2>
-                <div>
-                  <ul className="grid grid-cols-2">
-                    <li className="pb-2">
-                      <span className="00">Birthday</span>: 29 Agustus 1993
-                    </li>
-                    <li className="pb-2">Website: www.example.com</li>
-                    <li className="pb-2">Phone: 082122539599</li>
-                    <li className="pb-2">City: Jakarta, Indonesia</li>
-                    <li className="pb-2">Age: 33</li>
-                    <li className="pb-2">Degree: -</li>
-                    <li className="pb-2">Email: muhamad.ridho32@gmail.com</li>
-                    <li className="pb-2">Freelance: Available</li>
-                  </ul>
-                  <p className="mt-7">
-                    Frontend developer focused on building fast, clean, and
-                    responsive interfaces using React and Tailwind CSS.
-                    Experienced in translating designs into maintainable
-                    components, with a keen eye for user interaction details.
-                    Currently open to freelance projects or collaborations with
-                    product teams.
-                  </p>
-                </div>
-              </div>
+              <p className="mt-6 text-[15px] leading-relaxed text-[#5a656e]">
+                Frontend developer focused on building fast, clean, and
+                responsive interfaces using React and Tailwind CSS. Experienced
+                in translating designs into maintainable components, with a keen
+                eye for user interaction details. Currently open to freelance
+                projects or collaborationss with product teams.
+              </p>
             </div>
           </div>
         </div>
       </div>
-
-      {/* SKILL PAGE */}
-      <SkillPage />
-    </div>
+    </section>
   );
 };
 

@@ -1,18 +1,10 @@
-import ProfileImage from "../../public/images/header.jpeg";
-
-const HomePage = () => {
+const SkillPage = () => {
   return (
     <div className="homepage pb-10">
       <div className="container mx-auto px-4">
         <div className="w-full">
           <div className="box">
-            <h1 className="text-[32px]/tight font-medium mb-7 mt-7">
-              Skills
-              <p className="text-base/8 mb-7">
-                Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
-                consectetur velit
-              </p>
-            </h1>
+            <h1 className="text-[32px]/tight font-medium mb-7 mt-7">Skills</h1>
 
             <div
               className="container mx-auto px-4"
@@ -100,4 +92,4 @@ const HomePage = () => {
   );
 };
 
-export default HomePage;
+export default SkillPage;
