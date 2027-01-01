@@ -2,7 +2,6 @@ import { FaChevronRight } from "react-icons/fa";
 import ProfileImage from "../../public/images/header.jpeg";
 import Hero from "../component/Hero";
 import SkillPage from "../pages/SkillPage";
-FaChevronRight;
 
 const HomePage = () => {
   return (

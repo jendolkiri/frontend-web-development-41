@@ -4,6 +4,7 @@ import HomePage from "./pages/HomePage";
 import Hero from "./component/Hero";
 import SkillPage from "./pages/SkillPage";
 import ResumePage from "./pages/ResumePage";
+import AboutPage from "./pages/AboutPage";
 
 function App() {
   return (
@@ -11,14 +12,17 @@ function App() {
       {/* Navbar */}
       <Navbar />
 
-      {/* Hero Section */}
-      {/* <Hero /> */}
+      {/* Hero */}
+      <Hero />
+
+      {/* About Page */}
+      <AboutPage />
 
       {/* Content */}
-      <HomePage />
+      {/* <HomePage /> */}
 
       {/* Skill Page */}
-      {/* <SkillPage /> */}
+      <SkillPage />
 
       {/* Resume Page */}
       <ResumePage />
